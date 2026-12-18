@@ -1,25 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <link rel="stylesheet" href="./style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pen</title>
-  </head>
-  <body>
-<h2>NCYU公佈欄</h2>
-<h3>標題</h3>
-<input type ="text" id="title" size ="50"></input>
-<h3>內容</h3>
-<textarea id ="content" cols="50" rows="8"></textarea>
-<br>
-<button id="btn">送出</button>
-<div id ="list">
-  <div id ="list">
-    <h2>期末考重要訊息</h2>
-    <p>全校期末考全面 ALL PASS</p>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="./style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>留言板</title>
+</head>
+<body>
+  <div class="board">
+    <h2>留言板</h2>
+
+    <h3>主題</h3>
+    <input type="text" id="title" placeholder="輸入主題...">
+
+    <h3>今天的心情</h3>
+    <select id="mood">
+      <option value="happy">開心</option>
+      <option value="calm">平靜</option>
+      <option value="sad">難過</option>
+      <option value="angry">生氣</option>
+      <option value="love">幸福 / 喜歡</option>
+    </select>
+
+    <h3>想說的話</h3>
+    <textarea id="content" rows="5" placeholder="寫下你想說的話..."></textarea>
+
+    <br>
+    <button id="btn">發布留言</button>
+
+    <div id="list">
+      <p class="empty-tip">分享你的心情</p>
+    </div>
   </div>
-  </div>
+
   <script src="./script.js"></script>
-  </body>
+</body>
 </html>
